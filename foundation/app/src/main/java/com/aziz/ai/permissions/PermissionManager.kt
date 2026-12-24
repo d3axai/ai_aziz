@@ -17,7 +17,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 class PermissionManager(context: Context) : PermissionRepository {
-    private val app = context.applicationContext
+    internal val appContext = context.applicationContext
+    private val app = appContext
     private val manager = requireNotNull(app.getSystemService(AccessibilityManager::class.java))
     private val component = ComponentName(app, AzizAccessibilityService::class.java)
     private val history by lazy { app.getSharedPreferences("requests", Context.MODE_PRIVATE) }

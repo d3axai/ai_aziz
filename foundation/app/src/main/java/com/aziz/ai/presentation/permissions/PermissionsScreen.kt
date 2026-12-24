@@ -29,6 +29,7 @@ import com.aziz.ai.core.Glyph
 import com.aziz.ai.permissions.*
 import com.aziz.ai.permissions.PermissionState.*
 import com.aziz.ai.permissions.PermissionType.*
+import com.aziz.ai.control.ExecutionState
 
 private val palette @Composable get() = MaterialTheme.colorScheme
 
@@ -58,6 +59,8 @@ private fun PermissionState.headline() = when (this) {
 @Composable
 fun PermissionsScreen(model: PermissionViewModel) {
     val ui by model.state.collectAsStateWithLifecycle()
+    val controlState by model.controlState().collectAsStateWithLifecycle()
+    var controlResult by remember { mutableStateOf<Boolean?>(null) }
     val context = LocalContext.current
     val origin = androidx.compose.ui.platform.LocalView.current
     val uri = ("package:" + context.packageName).toUri()
@@ -105,6 +108,24 @@ fun PermissionsScreen(model: PermissionViewModel) {
                 if (ui.event != null && !ui.testing) Report(data.access, ui.event!!)
             }
         }
+        Surface(shape = RoundedCornerShape(20.dp), color = palette.surface) {
+            Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(tr(R.string.control_engine), fontWeight = FontWeight.Bold, color = palette.primary)
+                Text(tr(controlState.label()), color = if (controlState == ExecutionState.READY) palette.primary else palette.onSurfaceVariant)
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Button({ controlResult = model.testControlConnection() }, Modifier.weight(1f)) {
+                        Text(tr(R.string.test_control_connection))
+                    }
+                    OutlinedButton({ model.stopControl(); controlResult = false }, Modifier.weight(1f)) {
+                        Text(tr(R.string.stop_control_engine))
+                    }
+                }
+                controlResult?.let { result ->
+                    Text(tr(if (result) R.string.control_test_pass else R.string.control_test_fail),
+                        color = if (result) palette.primary else palette.error)
+                }
+            }
+        }
         Entry(R.string.permissions, R.string.access_label, R.string.access_info, access) {
             Action(R.string.open_access) { launch(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
             if (access == CONNECTED) {
@@ -139,6 +160,14 @@ fun PermissionsScreen(model: PermissionViewModel) {
     }
     if (ui.error) AlertDialog(onDismissRequest = model::dismiss, text = { Text(tr(R.string.action_failed)) },
         confirmButton = { TextButton(model::dismiss) { Text(tr(R.string.close)) } })
+}
+
+private fun ExecutionState.label() = when (this) {
+    ExecutionState.DISCONNECTED -> R.string.control_disconnected
+    ExecutionState.CONNECTING -> R.string.control_connecting
+    ExecutionState.READY -> R.string.control_ready
+    ExecutionState.STOPPED -> R.string.control_stopped
+    ExecutionState.ERROR -> R.string.control_error
 }
 
 @Composable

@@ -64,6 +64,16 @@
     <string name="action_failed">تعذّر تنفيذ الإجراء. راجع إعدادات Android يدويًا.</string>
     <string name="close">إغلاق</string>
     <string name="probe_note">الإمكانات المعلنة فقط. لم نختبر تنفيذ الإيماءات أو قراءة النوافذ.</string>
+    <string name="control_engine">محرك التحكم</string>
+    <string name="control_disconnected">خدمة الوصول غير متصلة</string>
+    <string name="control_connecting">جارٍ الاتصال بخدمة الوصول</string>
+    <string name="control_ready">محرك التحكم جاهز</string>
+    <string name="control_stopped">محرك التحكم متوقف</string>
+    <string name="control_error">خطأ في محرك التحكم</string>
+    <string name="test_control_connection">اختبار الاتصال</string>
+    <string name="stop_control_engine">إيقاف المحرك</string>
+    <string name="control_test_pass">نجح اختبار الاتصال</string>
+    <string name="control_test_fail">فشل اختبار الاتصال أو الخدمة غير جاهزة</string>
     <string name="probe_title">تقرير الاتصال</string>
     <string name="testing">جارٍ اختبار الاتصال…</string>
     <string name="registered">الخدمة مسجّلة</string>

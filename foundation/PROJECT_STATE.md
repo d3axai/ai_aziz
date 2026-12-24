@@ -1,6 +1,6 @@
 # AZIZ AI · Android
 
-- Current Phase: 02
+- Current Phase: 03.2
 - Project Version: 0.2.0
 - Version Code: 3
 - Package: com.aziz.ai
@@ -9,6 +9,20 @@
 - Permission Engine Status: Implemented
 - Accessibility Connection Status: Verified on API 29 and disabled after the test
 - Next Phase: Awaiting User Approval
+
+## TASK 03.2 Status
+
+- Branch: `feature/phase-03-device-control`
+- Last commit before task: `cf9192b`
+- Control bridge: Implemented with `StateFlow`, weak service reference and lock checks.
+- Engine state: `DISCONNECTED`, `CONNECTING`, `READY`, `STOPPED`, `ERROR`.
+- Action execution: Intentionally disabled. Requests are rejected with structured results.
+- Build: PASS using `assembleDebug`, `testDebugUnitTest` and `lintDebug`.
+- Device connection: BLOCKED because the available Android 10 emulator requires KVM and cannot start in this environment.
+- Manual service and UI screenshot tests: NOT_TESTED/BLOCKED.
+- Report: `reports/phase03/TEST_REPORT_03_2.md`.
+- New files: `control/DeviceControlEngine.kt`, `control/ExecutionState.kt`, `CONTROL_ENGINE_API.md`, `SECURITY_REPORT.md`, `MANIFEST_CHANGES_03_2.md`.
+- Modified files: `services/AccessibilityServiceBridge.kt`, `permissions/PermissionManager.kt`, `permissions/PermissionViewModel.kt`, `presentation/permissions/PermissionsScreen.kt`, Arabic and English strings.
 
 ## Completed Features
 

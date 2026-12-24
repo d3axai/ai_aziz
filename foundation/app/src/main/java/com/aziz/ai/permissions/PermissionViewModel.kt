@@ -4,6 +4,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aziz.ai.permissions.PermissionState.*
 import com.aziz.ai.permissions.PermissionType.ACCESS
+import com.aziz.ai.control.DeviceControlEngine
+import com.aziz.ai.control.ExecutionState
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.*
 
@@ -15,6 +17,7 @@ data class PermissionUi(
 )
 
 class PermissionViewModel(private val repository: PermissionRepository) : ViewModel() {
+    private val control = DeviceControlEngine((repository as PermissionManager).appContext)
     private val current = MutableStateFlow(PermissionUi())
     val state = current.asStateFlow()
     private var refreshJob: Job? = null
@@ -26,6 +29,7 @@ class PermissionViewModel(private val repository: PermissionRepository) : ViewMo
     }
 
     fun refresh() {
+        control.refresh()
         refreshJob?.cancel()
         refreshJob = viewModelScope.launch {
             val first = repository.read(false)
@@ -35,6 +39,15 @@ class PermissionViewModel(private val repository: PermissionRepository) : ViewMo
                 applySnapshot(repository.read(true))
             }
         }
+    }
+
+    fun controlState(): StateFlow<ExecutionState> = control.state
+    fun testControlConnection(): Boolean = control.diagnose()
+    fun stopControl() = control.stop()
+
+    override fun onCleared() {
+        control.close()
+        super.onCleared()
     }
 
     private fun applySnapshot(next: PermissionSnapshot) {

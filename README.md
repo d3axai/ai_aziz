@@ -81,3 +81,7 @@ cd foundation  # or connected
 - [المشروع المحلي وتعليمات البناء](foundation/README.md) · [حالة المرحلة الثانية](foundation/PROJECT_STATE.md) · [تغييرات Manifest](foundation/MANIFEST_CHANGES.md)
 - [مصدر نسخة Groq](connected) · [الوسيط](connected/bridge/relay.py) · [الاختبار على Android](connected/app/src/androidTest)
 - [تاريخ المرحلة الأولى](foundation/reports/phase01.md)
+
+### TASK 03.2 · قناة محرك التحكم
+
+أضيفت قناة داخلية آمنة بين خدمة الوصول ومحرك التحكم في فرع `feature/phase-03-device-control`. تعرض شاشة الصلاحيات بطاقة «محرك التحكم» وحالة الاتصال، وتتحقق من قفل الهاتف. لا تنفذ هذه المهمة أي إيماءة أو كتابة أو فتح تطبيق، ولا تربط Groq. راجع [واجهة القناة](foundation/CONTROL_ENGINE_API.md) و[تقرير الاختبارات](foundation/reports/phase03/TEST_REPORT_03_2.md). تعذر اختبار الخدمة يدويًا لأن محاكي Android 10 في بيئة التنفيذ يحتاج KVM غير المتاح.

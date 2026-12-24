@@ -31,6 +31,9 @@ object AccessibilityServiceBridge {
     fun live(): Boolean = mutable.value.state == CONNECTED &&
         runCatching { active.get()?.serviceInfo != null }.getOrDefault(false)
 
+    fun diagnosticReady(context: android.content.Context): Boolean =
+        live() && !(context.getSystemService(android.app.KeyguardManager::class.java)?.isKeyguardLocked ?: true)
+
     fun disable(): Boolean {
         val service = active.get() ?: return false
         return runCatching { service.disableSelf() }.isSuccess

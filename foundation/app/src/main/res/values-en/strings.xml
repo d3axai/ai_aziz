@@ -64,6 +64,16 @@
     <string name="action_failed">Action unavailable. Check Android settings manually.</string>
     <string name="close">Close</string>
     <string name="probe_note">Declared capabilities only. No gestures or window reading were tested.</string>
+    <string name="control_engine">Control engine</string>
+    <string name="control_disconnected">Accessibility service disconnected</string>
+    <string name="control_connecting">Connecting to accessibility service</string>
+    <string name="control_ready">Control engine ready</string>
+    <string name="control_stopped">Control engine stopped</string>
+    <string name="control_error">Control engine error</string>
+    <string name="test_control_connection">Test connection</string>
+    <string name="stop_control_engine">Stop engine</string>
+    <string name="control_test_pass">Connection test passed</string>
+    <string name="control_test_fail">Connection test failed or service is not ready</string>
     <string name="probe_title">Connection report</string>
     <string name="testing">Testing connection…</string>
     <string name="registered">Accessibility Registered</string>
