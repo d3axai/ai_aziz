@@ -2,3 +2,12 @@ Stopping Daemon(s)
 1 Daemon stopped
 Performing Streamed Install
 Success
+Performing Streamed Install
+Success
+INSTRUMENTATION_STATUS: check=Request submitted
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: check=Groq · Qwen 3.6 27B
+عاصمة اليابان هي **طوكيو**.
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: result=PASS
+INSTRUMENTATION_CODE: -1

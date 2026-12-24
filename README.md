@@ -42,6 +42,14 @@ Kotlin · Jetpack Compose · Material 3 · Android 10+ · العربية وال�
 - **Android 13** — فحص إضافي للإشعارات يشمل [الطلب](foundation/reports/phase02/api33-request.png) و[الرفض](foundation/reports/phase02/api33-denied.png) و[القبول](foundation/reports/phase02/api33-granted.png).
 - **Groq** — [سجل اختبار المحادثة](connected/PROJECT_STATE.md) و[لقطة الرد على رسالة مختصرة](connected/reports/groq-manual.png).
 
+### اختبار المحادثة بالعربية على Android 10
+
+أدخل اختبار الواجهة سؤال «ما عاصمة اليابان؟» وضغط زر الإرسال. تلقّى الوسيط رد Groq وعرض التطبيق «عاصمة اليابان هي طوكيو». انتهى الاختبار بنتيجة **PASS**. تظهر علامات Markdown كنص عادي في هذا الإصدار.
+
+<p align="center"><img src="connected/reports/groq-chat.png" width="300" alt="رد Groq بالعربية في تطبيق AZIZ AI"></p>
+
+[سجل اختبار الواجهة](connected/reports/device.txt) · [سجل الوسيط](connected/reports/relay.txt) · [صورة بالحجم الكامل](connected/reports/groq-chat.png)
+
 <a id="start"></a>
 ## التشغيل
 

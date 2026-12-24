@@ -13,3 +13,9 @@
 ## Manual emulator test
 
 On Android 10 the on-screen input contained only “Japan cap” when submitted. Groq asked for clarification. This verifies real two-way transport, not the Arabic answer check. [Screenshot](reports/groq-manual.png) · [Relay log](reports/relay.txt)
+
+## Arabic end-to-end test · PASS
+
+On Android 10 (API 29), FoundationChecks entered «ما عاصمة اليابان؟» through the app UI, clicked Send and found the model response «عاصمة اليابان هي **طوكيو**.» in chat. The check required the expected city and no opening think tag. It finished with result=PASS. The UI displays Markdown punctuation literally. The Android emulator used ADB on the host. Physical USB hardware was not tested.
+
+[Chat screenshot](reports/groq-chat.png) · [Instrumentation output](reports/device.txt) · [Groq relay](reports/relay.txt) · [Build](reports/gradle.txt)
