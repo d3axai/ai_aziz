@@ -1,1 +1,2 @@
 USB relay ready qwen/qwen3.6-27b
+Groq response received

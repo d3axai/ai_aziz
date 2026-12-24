@@ -9,3 +9,7 @@
 - assembleDebug, assembleDebugAndroidTest, testDebugUnitTest and lintDebug succeeded. 3 unit tests passed. Lint reported 0 errors and 7 warnings.
 - APK signature verified. Installed and launched on an Android 10 emulator.
 - Requires one authorized ADB device, a running host relay and a Groq account. No physical phone tested.
+
+## Manual emulator test
+
+On Android 10 the on-screen input contained only “Japan cap” when submitted. Groq asked for clarification. This verifies real two-way transport, not the Arabic answer check. [Screenshot](reports/groq-manual.png) · [Relay log](reports/relay.txt)
