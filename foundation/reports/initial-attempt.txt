@@ -1,0 +1,14 @@
+INSTRUMENTATION_STATUS: check=TEST-05 Arabic home, RTL and dark theme
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: check=Voice notice visible
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: check=TEST-09 Local message, engine notices and buttons
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: check=TEST-06 All five pages
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: error=java.lang.IllegalStateException: Unexpected theme pixel -16250094
+	at com.aziz.ai.FoundationChecks.checkTheme(FoundationChecks.kt:59)
+	at com.aziz.ai.FoundationChecks.onStart(FoundationChecks.kt:105)
+	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2189)
+
+INSTRUMENTATION_CODE: 0

@@ -1,0 +1,25 @@
+/workspace/shared/AZIZ-AI-0.1.0-debug.apk
+Signer #1 certificate SHA-256 digest: e008e8e39f452aa77f8d896581acd731e29b495cfec98505f018b1a1d8c6bf28
+/workspace/shared/AZIZ-AI-0.1.1-usb-debug.apk
+Signer #1 certificate SHA-256 digest: e008e8e39f452aa77f8d896581acd731e29b495cfec98505f018b1a1d8c6bf28
+app/build/outputs/apk/debug/app-debug.apk
+Signer #1 certificate SHA-256 digest: e008e8e39f452aa77f8d896581acd731e29b495cfec98505f018b1a1d8c6bf28
+package: com.aziz.ai
+uses-permission: name='android.permission.RECORD_AUDIO'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.SYSTEM_ALERT_WINDOW'
+package: name='com.aziz.ai' versionCode='3' versionName='0.2.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+sdkVersion:'29'
+targetSdkVersion:'37'
+launchable-activity: name='com.aziz.ai.MainActivity'  label='' icon=''
+bc1c426735d1fe6154acce02d12aa9b98cc10cff2b0281d764846d7047eea520  app/build/outputs/apk/debug/app-debug.apk
+N: android=http://schemas.android.com/apk/res/android
+  E: accessibility-service (line=9)
+    A: android:description(0x01010020)=@0x7f08009a
+    A: android:accessibilityEventTypes(0x01010380)=(type 0x11)0x1
+    A: android:packageNames(0x01010381)="com.aziz.ai" (Raw: "com.aziz.ai")
+    A: android:accessibilityFeedbackType(0x01010382)=(type 0x11)0x10
+    A: android:notificationTimeout(0x01010383)=(type 0x10)0x0
+    A: android:accessibilityFlags(0x01010384)=(type 0x11)0x50
+    A: android:canRetrieveWindowContent(0x01010385)=(type 0x12)0xffffffff
+    A: android:canPerformGestures(0x0101050d)=(type 0x12)0xffffffff

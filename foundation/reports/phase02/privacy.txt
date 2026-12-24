@@ -1,0 +1,17 @@
+Not present: getRootInActiveWindow
+Not present: rootInActiveWindow
+Not present: getWindows(
+Not present: performGlobalAction
+Not present: dispatchGesture
+Not present: MediaRecorder
+Not present: AudioRecord
+Not present: MediaProjectionManager
+Not present: event.text
+Not present: event.source
+Not present: event.contentDescription
+Not present: Settings.Secure.put
+Not present: HttpURLConnection
+Not present: java.net.
+Not present: okhttp
+Not present: android.util.Log
+Merged permissions, binding protection and event scope verified

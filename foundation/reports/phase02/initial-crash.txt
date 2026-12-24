@@ -1,0 +1,6 @@
+12-24 06:37:53.313  4553  4553 E AndroidRuntime: FATAL EXCEPTION: main
+12-24 06:37:53.313  4553  4553 E AndroidRuntime: Process: com.aziz.ai, PID: 4553
+12-24 06:37:53.313  4553  4553 E AndroidRuntime: java.lang.IllegalStateException: No ActivityResultRegistryOwner was provided via LocalActivityResultRegistryOwner
+12-24 06:37:53.313  4553  4553 E AndroidRuntime: 	at androidx.activity.compose.ActivityResultRegistryKt.rememberLauncherForActivityResult(ActivityResultRegistry.kt:93)
+12-24 06:37:53.313  4553  4553 E AndroidRuntime: 	at com.aziz.ai.presentation.permissions.PermissionsScreenKt.PermissionsScreen(PermissionsScreen.kt:64)
+12-24 06:37:53.313  4553  4553 E AndroidRuntime: 	at com.aziz.ai.presentation.AppKt.App$lambda$19$lambda$18(App.kt:80)

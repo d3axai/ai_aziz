@@ -1,0 +1,2 @@
+     Bound services:{Service[label=AZIZ AI, feedbackType[FEEDBACK_GENERIC], capabilities=33, eventTypes=TYPE_VIEW_CLICKED, notificationTimeout=0]}
+     Enabled services:{{com.aziz.ai/com.aziz.ai.services.AzizAccessibilityService}}

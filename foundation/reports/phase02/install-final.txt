@@ -1,0 +1,5 @@
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.aziz.ai/.MainActivity }
+Performing Streamed Install
+Success

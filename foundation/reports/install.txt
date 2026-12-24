@@ -1,0 +1,13 @@
+booted
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.aziz.ai/.MainActivity }
+Status: timeout
+LaunchState: UNKNOWN (-1)
+Activity: com.aziz.ai/.MainActivity
+WaitTime: 15809
+Complete
+          state=RESUMED stopped=false delayedResume=false finishing=false
+    mResumedActivity: ActivityRecord{c0a91e u0 com.aziz.ai/.MainActivity t6}
+ ResumedActivity:ActivityRecord{c0a91e u0 com.aziz.ai/.MainActivity t6}
+  ResumedActivity: ActivityRecord{c0a91e u0 com.aziz.ai/.MainActivity t6}

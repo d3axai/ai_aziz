@@ -1,0 +1,7 @@
+.env*
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+connected/reports/previous/
