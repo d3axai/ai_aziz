@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aziz.ai.ConversationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T21:35:27.078Z" hostname="34c4dd32d1c6" time="0.09">
+  <properties/>
+  <testcase name="ignoresBlankCommands" classname="com.aziz.ai.ConversationTest" time="0.029"/>
+  <testcase name="failureNeverCreatesAnAnswer" classname="com.aziz.ai.ConversationTest" time="0.039"/>
+  <testcase name="rejectsMissingContent" classname="com.aziz.ai.ConversationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

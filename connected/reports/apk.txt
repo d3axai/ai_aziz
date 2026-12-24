@@ -1,0 +1,14 @@
+d0433c302e5f7cd9d162ab171927c49565e7fb1780f1f6cbefb535a8ecb3ff9e  app/build/outputs/apk/debug/app-debug.apk
+package: name='com.aziz.ai.groq' versionCode='4' versionName='0.1.2-groq' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+sdkVersion:'29'
+targetSdkVersion:'37'
+launchable-activity: name='com.aziz.ai.MainActivity'  label='' icon=''
+package: com.aziz.ai.groq
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1

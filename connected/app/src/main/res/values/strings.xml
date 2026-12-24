@@ -1,0 +1,34 @@
+<resources>
+    <string name="home">الرئيسية</string>
+    <string name="chat">المحادثة</string>
+    <string name="tasks">المهام</string>
+    <string name="permissions">الصلاحيات</string>
+    <string name="settings">الإعدادات</string>
+    <string name="hello">مرحبًا عبدالعزيز</string>
+    <string name="subtitle">مساعدك الشخصي الذكي</string>
+    <string name="ready">النظام الأساسي جاهز</string>
+    <string name="mic">الميكروفون</string>
+    <string name="voice">المحرك الصوتي غير مفعّل في هذا الإصدار.</string>
+    <string name="hint">اكتب أمرًا هنا…</string>
+    <string name="send">إرسال</string>
+    <string name="empty_chat">لا توجد رسائل بعد</string>
+    <string name="offline">الإرسال عبر USB إلى Groq للرسالة الحالية فقط.</string>
+    <string name="empty_tasks">لا توجد مهام حاليًا</string>
+    <string name="later">ستظهر مهامك هنا لاحقًا.</string>
+    <string name="disabled">محرك الصلاحيات غير مفعّل بعد</string>
+    <string name="none">لا يطلب هذا الإصدار أي صلاحيات.</string>
+    <string name="language">اللغة</string>
+    <string name="appearance">المظهر</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+    <string name="about">حول التطبيق</string>
+    <string name="version">الإصدار %1$s</string>
+    <string name="privacy">الخصوصية</string>
+    <string name="details">تُحفظ التفضيلات على الهاتف. يمر النص عبر ذاكرة التخزين المؤقت الخاصة بالتطبيق إلى الحاسوب المتصل ثم إلى Groq. قد تبقى ملفات مؤقتة عند الانقطاع. لا تُرسل المحادثات السابقة.</string>
+    <string name="error">تعذّر الوصول إلى الإعدادات المحفوظة.</string>
+    <string name="waiting">بانتظار رد الوسيط عبر USB…</string>
+    <string name="unavailable">تعذّر الاتصال. تحقق من USB وتشغيل الوسيط.</string>
+    <string name="credit">نفد رصيد Groq API. أضف رصيدًا ثم أعد الإرسال.</string>
+    <string name="limited">بلغت حد الطلبات المتاح. حاول لاحقًا.</string>
+    <string name="failure">تعذّر الحصول على رد من Groq. تحقق من الوسيط.</string>
+</resources>
